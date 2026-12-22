@@ -1,51 +1,43 @@
-## ⭐ Bem-vindos ao meu Git ⭐
+# Alisson Ramos
 
-👨‍💻**Desenvolvedor Full Stack em VB.NET** na **Datavale Tecnologia & Sistemas**  
+**Tecnologia da Informação · Desenvolvimento de Software · Banco de Dados**
 
-🎓 Estudante de **Sistemas de Informação** (4º semestre) na **FEF - Fundação Educacional de Fernandópolis**
+[LinkedIn](https://www.linkedin.com/in/alisson-ramos-6b137b2b8/) · [Repositórios](https://github.com/AlissonGGR?tab=repositories)
 
-🎶 **A música é capaz de reproduzir, em sua forma real, a dor que dilacera a alma e o sorriso que inebria.**
+Atuo como Analista de TI na Rodoviário Crismara e curso Análise e Desenvolvimento de Sistemas na UniFECAF. Tenho experiência anterior em desenvolvimento de aplicações corporativas e análise de dados, com interesse em backend, automação e integração de sistemas.
 
-🚀 Sempre buscando evoluir como pessoa e profissional.
+## Projetos em destaque
 
----
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [TechFlow Task Manager](https://github.com/AlissonGGR/techflow-task-manager) | Gestão de tarefas logísticas, prioridades, filtro crítico e integração contínua. | Python, Flask, Pytest, GitHub Actions |
+| [ConectaStore](https://github.com/AlissonGGR/ConectaStore) | Motor de recomendação baseado em grafos, com BFS, DFS e benchmarks. | Rust, Cargo |
+| [DevJava Store](https://github.com/AlissonGGR/JavaVenda) | Catálogo web e simulação de checkout com servidor HTTP nativo. | Java, HTML, CSS, JavaScript |
+| [Sistema de Estacionamento](https://github.com/AlissonGGR/desafio-estacionamento) | Gestão de veículos, permanência e cálculo de tarifas. | C#, .NET |
+| [Haikyuu Fly High](https://github.com/AlissonGGR/haikyuu-fly-high-full) | Projeto pessoal de interface web para consulta e planejamento de equipes. | Next.js, React, TypeScript |
 
-### 💼 Tecnologias e Ferramentas
+## Tecnologias
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Alisson-CSharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="Alisson-dotnet" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-plain-wordmark.svg">
-  <img align="center" alt="Alisson-sql" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-  <img align="center" alt="Alisson-oracle" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg">
-  <img align="center" alt="Alisson-html" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Alisson-css" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Alisson-js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-</div>
+| Área | Ferramentas |
+| --- | --- |
+| Desenvolvimento | .NET, VB.NET, ASP.NET, C#, Python, Flask, Java, Rust |
+| Web | HTML, CSS, JavaScript, React, TypeScript |
+| Dados | SQL Server, PostgreSQL, Oracle, SQLite, Power BI |
+| Qualidade e versionamento | Git, GitHub, GitHub Actions, Pytest, Flake8 |
+| Engenharia de software | APIs REST, UML, Kanban, modelagem relacional |
 
----
+## Experiência
 
-### 🧰 Outras Experiências
+- **Rodoviário Crismara:** suporte a usuários, diagnóstico de incidentes e continuidade das operações de TI.
+- **Datavale Tecnologia & Sistemas:** desenvolvimento e manutenção de aplicações corporativas, integrações e consultas SQL.
+- **Suprasys:** relatórios, dashboards e suporte a demandas de dados.
 
-- 🔧 Atuação anterior com **infraestrutura de TI**, redes e servidores  
-- ⚙️ Práticas e automações com **DevOps**  
-- 💡 Entusiasta de tecnologia, sempre aprendendo e criando projetos no tempo livre
+## Estudos
 
----
+Análise e Desenvolvimento de Sistemas — UniFECAF.
 
-### 📊 Power BI & Dados
-
-- 🧠 **Nível avançado** em Power BI  
-- 📚 Certificado pela **Xperiun**  
-- 📊 Vários **projetos de BI publicados** com foco em visualização de dados e análises estratégicas  
-- 💾 Proeficiência em **PLSQL, Oracle e MySQL**
-
-### 🌐 Conecte-se comigo
-
-<div> 
-  <a href="mailto:alissonguilherme499@gmail.com"><img src="https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/alisson-ramos-6b137b2b8" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
+Repositórios de exercícios e desafios: [Python](https://github.com/AlissonGGR/estudos-logica-python) · [Java](https://github.com/AlissonGGR/desafio-rankeada-java) · [C#](https://github.com/AlissonGGR/desafio-classificador-nivel-heroi).
 
 ---
 
-⭐ Obrigado por visitar meu perfil! Sinta-se à vontade para explorar meus repositórios e projetos!
+[Meu perfil no LinkedIn](https://www.linkedin.com/in/alisson-ramos-6b137b2b8/)
