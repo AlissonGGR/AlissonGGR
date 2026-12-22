@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
+<title id="title">Alisson Ramos</title><desc id="desc">Tecnologia da informação, software e dados</desc>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#30363d" stroke-width=".7"/></pattern><linearGradient id="fade"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient></defs>
+<rect width="1000" height="220" rx="14" fill="url(#fade)"/><rect x="610" width="390" height="220" fill="url(#grid)" opacity=".65"/>
+<rect x="1" y="1" width="998" height="218" rx="13" fill="none" stroke="#30363d"/>
+<g font-family="monospace" font-size="13" fill="#8b949e"><text x="36" y="35">PORTFOLIO / ALISSONGGR</text><text x="36" y="190">BRASIL  /  SOFTWARE &amp; IT</text></g>
+<path d="M36 53H580" stroke="#30363d"/><text x="32" y="119" font-family="Arial,sans-serif" font-size="57" font-weight="700" fill="#f0f6fc">Alisson Ramos</text>
+<text x="36" y="151" font-family="monospace" font-size="17" fill="#79c0ff">IT Analyst · Software · Databases</text>
+<g transform="translate(710 57)" fill="none" stroke="#79c0ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M38 13L4 48l34 35M112 13l34 35-34 35M89 2L61 94"/></g>
+<circle cx="955" cy="29" r="4" fill="#3fb950"/><circle cx="940" cy="29" r="4" fill="#6e7681"/><circle cx="925" cy="29" r="4" fill="#6e7681"/>
+</svg>
